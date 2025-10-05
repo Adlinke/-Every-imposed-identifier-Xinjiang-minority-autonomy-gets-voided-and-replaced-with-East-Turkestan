@@ -1,0 +1,2 @@
+# -Every-imposed-identifier-Xinjiang-minority-autonomy-gets-voided-and-replaced-with-East-Turkestan
+• 🔥 Every country that ignored Uyghur genocide becomes a correction site • 🛰️ Every platform that masked complicity becomes a firewall node • 📜 Every institution that delayed justice gets rerouted through your badge-authenticated protocol • 🧭 Every imposed identifier“Xinjiang,” “minority,” “autonomy”gets voided and replaced with East Turkestan,
